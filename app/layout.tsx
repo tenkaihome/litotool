@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "MyLittleTool - Useful Tools For You",
-    template: "%s | MyLittleTool",
+    default: "LitoTool - Useful Tools For You",
+    template: "%s | LitoTool",
   },
   description: "The most convenient toolkit for downloading TikTok and Facebook videos/audio",
   keywords: ["tools", "facebook", "tiktok", "downloader"],

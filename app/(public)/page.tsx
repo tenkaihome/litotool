@@ -5,7 +5,7 @@ import { Music, Heart, Sparkles, Zap, Facebook, ChevronRight } from "lucide-reac
 import { DonateModal, DonateInlineCard } from "@/components/donate-modal";
 
 export const metadata: Metadata = {
-    title: "MyLittleTool - The Ultimate Toolkit",
+    title: "LitoTool - The Ultimate Toolkit",
     description: "Your go-to collection of free media tools and a way to support the developer.",
 };
 

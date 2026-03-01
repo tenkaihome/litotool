@@ -40,7 +40,7 @@ export function SiteHeader() {
                                 <Heart className="h-5 w-5 text-white fill-white/20" />
                             </div>
                             <span className="hidden sm:inline-block bg-gradient-to-r from-foreground to-muted-foreground bg-clip-text text-transparent transition-colors group-hover:from-primary group-hover:to-pink-600">
-                                MyLittleTool
+                                LitoTool
                             </span>
                         </Link>
 
@@ -106,7 +106,7 @@ export function SiteHeader() {
                                         <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
                                             <Heart className="h-4 w-4 text-white" />
                                         </div>
-                                        MyLittleTool
+                                        LitoTool
                                     </SheetTitle>
                                 </SheetHeader>
                                 <nav className="flex flex-col gap-2 mt-8 px-2">
